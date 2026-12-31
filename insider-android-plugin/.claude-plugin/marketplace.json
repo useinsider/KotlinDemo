@@ -1,0 +1,12 @@
+{
+  "name": "insider-sdk-integration-skills-android",
+  "description": "Insider One Android SDK integration skills for Claude Code",
+  "owner": { "name": "Insider One Mobile SDK Integration" },
+  "plugins": [
+    {
+      "name": "insider-android",
+      "source": "./",
+      "description": "Audit and set up Insider One Android SDK push integrations (FCM, Gradle, Application class) in Android Studio projects."
+    }
+  ]
+}

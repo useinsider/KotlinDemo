@@ -1,0 +1,8 @@
+{
+  "name": "insider-android",
+  "displayName": "Insider Android",
+  "version": "1.0.0",
+  "description": "Audit and set up Insider Android SDK push integrations (FCM, Gradle, Application class) in Android Studio projects.",
+  "author": { "name": "Insider One Mobile SDK Integration" },
+  "keywords": ["insider", "android", "push", "fcm", "gradle", "audit"]
+}
